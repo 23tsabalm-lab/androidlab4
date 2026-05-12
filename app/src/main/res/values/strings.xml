@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">Планувальник подій</string>
+
+    <!-- Navigation -->
+    <string name="title_calendar">Календар</string>
+    <string name="title_event_list">Список подій</string>
+    <string name="title_add_event">Нова подія</string>
+
+    <!-- Calendar -->
+    <string name="calendar_header">Календар подій</string>
+    <string name="btn_previous_month">←</string>
+    <string name="btn_next_month">→</string>
+    <string name="events_for_date">Події на %1$s</string>
+    <string name="no_events_for_date">Немає подій на цю дату</string>
+    <string name="view_all_events">Переглянути всі події</string>
+
+    <!-- Event List -->
+    <string name="event_list_header">Усі події</string>
+    <string name="no_events">Подій поки немає.\nНатисніть + щоб додати першу!</string>
+    <string name="event_count">Кількість подій: %1$d</string>
+
+    <!-- Add Event -->
+    <string name="event_title">Назва події</string>
+    <string name="event_description">Опис</string>
+    <string name="event_date">Дата</string>
+    <string name="event_time">Час</string>
+    <string name="event_category">Категорія</string>
+    <string name="btn_save">Зберегти</string>
+    <string name="btn_cancel">Скасувати</string>
+    <string name="select_date">Оберіть дату</string>
+    <string name="select_time">Оберіть час</string>
+
+    <!-- Categories -->
+    <string name="category_work">Робота</string>
+    <string name="category_personal">Особисте</string>
+    <string name="category_health">Здоров\'я</string>
+    <string name="category_education">Навчання</string>
+    <string name="category_other">Інше</string>
+
+    <!-- Theme -->
+    <string name="switch_theme">Змінити тему</string>
+    <string name="light_theme">Світла тема</string>
+    <string name="dark_theme">Темна тема</string>
+
+    <!-- Messages -->
+    <string name="event_saved">Подію збережено!</string>
+    <string name="event_deleted">Подію видалено</string>
+    <string name="fill_required_fields">Заповніть обов\'язкові поля</string>
+    <string name="delete_event">Видалити</string>
+
+    <!-- Days of week -->
+    <string name="mon">Пн</string>
+    <string name="tue">Вт</string>
+    <string name="wed">Ср</string>
+    <string name="thu">Чт</string>
+    <string name="fri">Пт</string>
+    <string name="sat">Сб</string>
+    <string name="sun">Нд</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_add_event">Додати подію</string>
+    <string name="cd_theme_toggle">Перемкнути тему</string>
+</resources>
